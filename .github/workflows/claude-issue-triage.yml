@@ -55,7 +55,7 @@ jobs:
             1. Lee el issue:
                `gh issue view ${{ github.event.issue.number }} --json title,body,labels,comments`
 
-            2. Revisa los labels que existen en el repo:
+            2. Revisa por favor los labels que existen en el repo:
                `gh label list`
 
             3. Deja el issue con entre 1 y 4 labels apropiados:
