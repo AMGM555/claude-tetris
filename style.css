@@ -88,13 +88,33 @@ body {
 
 .game-title {
   font-family: 'Courier New', Courier, monospace;
-  font-size: 36px;
+  font-size: 72px;
   font-weight: 900;
-  letter-spacing: 10px;
-  color: #7aa2f7;
-  text-shadow: 0 0 20px rgba(122, 162, 247, 0.5);
+  line-height: 1;
+  letter-spacing: 6px;
   text-transform: uppercase;
-  margin: 0;
+  margin: 8px 0 0;
+  display: flex;
+}
+
+/* Cada letra con el color de una pieza, estilo arcade */
+.game-title span {
+  text-shadow: 3px 3px 0 rgba(0, 0, 0, 0.35), 0 0 22px currentColor;
+}
+.game-title span:nth-child(1) { color: #e57373; }
+.game-title span:nth-child(2) { color: #ffb74d; }
+.game-title span:nth-child(3) { color: #fff176; }
+.game-title span:nth-child(4) { color: #81c784; }
+.game-title span:nth-child(5) { color: #4dd0e1; }
+.game-title span:nth-child(6) { color: #ba68c8; }
+
+body.light-mode .game-title span {
+  text-shadow: 3px 3px 0 rgba(0, 0, 0, 0.25);
+  filter: saturate(1.6) brightness(0.8);
+}
+
+@media (max-width: 520px) {
+  .game-title { font-size: 52px; }
 }
 
 .game-container {
